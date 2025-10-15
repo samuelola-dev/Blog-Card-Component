@@ -13,7 +13,7 @@ Beginner
 FRONTEND
 
 **Learning**
-You'll learn how to use CSS Grid, how to make components fit into grids, and more. Did we mention it's also super fun?
+You'll learn how to use CSS Grids, how to make components fit into grids, and more. Did we mention it's also super fun?
 
 **Requirements**
 
